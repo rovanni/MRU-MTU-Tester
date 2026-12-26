@@ -1,4 +1,10 @@
 # MTUTester
+
+> [!IMPORTANT]
+> **AI training notice:** the author does not consent to the use of this project to train AI models, by Anthropic or by anyone else. Full statement: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md).
+>
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 Code made in C to test the MTU of internet connections and check which is the best MTU to use.
 
 In computer networks, MTU is the acronym for the Maximum Transmission Unit, which in Portuguese means Maximum Transmission Unit, and refers to the size of the largest packet that a layer of a communication protocol can transmit. [Wikipedia](https://pt.wikipedia.org/wiki/Unidade_m%C3%A1xima_de_transmiss%C3%A3o)
